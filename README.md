@@ -13,6 +13,7 @@
 | Editar PDF | Rotar · Números de página · Marca de agua · Recortar · Editar (texto, imágenes, formas, resaltado, dibujo) · Formularios |
 | Seguridad | Desbloquear · Proteger (AES-256) · Firmar · Censurar · Comparar |
 | PDF inteligente | Traducir PDF · PDF a Markdown |
+| Utilidades | Contador de letras · Comparar texto o código · Generador de QR (con estilos, logo y descarga PNG/JPG/SVG/WEBP) |
 
 ## Publicarla en GitHub Pages (gratis)
 

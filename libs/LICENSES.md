@@ -17,5 +17,7 @@ Todos se usan sin modificaciones y corren 100 % en el navegador.
 | pptxgen.min.js | [PptxGenJS](https://github.com/gitbrent/PptxGenJS) | MIT |
 | tesseract/ | [Tesseract.js](https://github.com/naptha/tesseract.js) + datos de idioma | Apache 2.0 |
 | fonts/ | Dancing Script, Great Vibes, Caveat (SIL OFL 1.1), Homemade Apple (Apache 2.0) vía Fontsource | OFL / Apache 2.0 |
+| qr-code-styling.js | [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) | MIT |
+| jsQR.js | [jsQR](https://github.com/cozmo/jsQR) | Apache 2.0 |
 | sRGB.icc | Perfil de color sRGB IEC61966-2.1 (ICC) | Libre distribución |
 | ../js/icons.js | Íconos [Lucide](https://lucide.dev) | ISC |

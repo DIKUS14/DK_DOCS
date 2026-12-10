@@ -12,6 +12,8 @@ const DK = (window.DK = {
     { id: 'editar', name: 'Editar PDF', color: '#a8578f' },
     { id: 'seguridad', name: 'Seguridad de PDF', color: '#3f6fa8' },
     { id: 'inteligente', name: 'PDF inteligente', color: '#7650e0' },
+    { id: 'utilidades', name: 'Utilidades', color: '#0f9d8a' },
+    { id: 'codigo', name: 'Texto y código', color: '#0e8f86' },
   ],
   register(tool) { this.tools.push(tool); },
 });
@@ -96,6 +98,7 @@ const LIBS = {
   html2canvas: ['libs/html2canvas.min.js'],
   pptx: ['libs/jszip.min.js', 'libs/pptxgen.min.js'],
   tesseract: ['libs/tesseract/tesseract.min.js'],
+  qr: ['libs/qr-code-styling.js', 'libs/jsQR.js'],
 };
 const loaded = {};
 function loadScript(src) {

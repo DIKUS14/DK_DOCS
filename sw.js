@@ -1,6 +1,6 @@
 // DKDOCS — service worker: permite usar la app sin internet.
 // Si cambias archivos, sube la versión para que los navegadores descarguen lo nuevo.
-const CACHE = 'dkdocs-v1';
+const CACHE = 'dkdocs-v2';
 const CORE = [
   './',
   './index.html',
@@ -19,6 +19,7 @@ const CORE = [
   './js/tools/optimizar.js',
   './js/tools/organizar.js',
   './js/tools/seguridad.js',
+  './js/tools/utilidades.js',
 ];
 
 self.addEventListener('install', (e) => {
